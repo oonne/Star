@@ -8,6 +8,11 @@
 
 # 有趣的项目
 
+## [REA](https://github.com/morluto/rea)
+
+- [![GitHub stars](https://img.shields.io/github/stars/morluto/rea)](https://github.com/morluto/rea)
+- 逆向一切。
+
 ## [Photo-Sphere-Viewer](https://github.com/mistic100/Photo-Sphere-Viewer)
 
 - <kbd>JavaScript</kbd>
@@ -218,7 +223,7 @@
 
 - <kbd>Web</kbd>
 - [![GitHub stars](https://img.shields.io/github/stars/calesthio/Crucix)](https://github.com/calesthio/Crucix)
-- 全球情报聚合仪表盘。
+- 全球情报聚合仪表盘。[效果图](https://www.crucix.live/)
 
 # 资源
 
